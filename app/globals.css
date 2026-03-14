@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #FFD700;
+  --gold-light: #FFF8DC;
+  --gold-neon: #FFE55C;
+  --black: #000000;
+  --white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-black text-white px-8 py-3 rounded-full font-medium 
+           hover:bg-gradient-to-r hover:from-black hover:to-yellow-600 
+           transition-all duration-300 shadow-lg hover:shadow-yellow-500/20;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-black text-black px-8 py-3 rounded-full font-medium 
+           hover:bg-black hover:text-white transition-all duration-300;
+  }
+  
+  .btn-gold {
+    @apply bg-gradient-to-r from-yellow-500 to-yellow-400 text-black px-8 py-3 
+           rounded-full font-semibold hover:from-yellow-400 hover:to-yellow-300 
+           transition-all duration-300 shadow-lg shadow-yellow-500/30;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-black via-yellow-600 to-yellow-400 bg-clip-text text-transparent;
+  }
+
+  .card-hover {
+    @apply hover:shadow-xl hover:shadow-yellow-500/10 transition-all duration-300 
+           border border-gray-100 hover:border-yellow-400/50 rounded-2xl;
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-20;
+  }
+
+  .team-gradient {
+    @apply bg-gradient-to-b from-black via-gray-900 to-yellow-900/80;
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: var(--gold);
+  }
+  
+  .bg-gold {
+    background-color: var(--gold);
+  }
+  
+  .border-gold {
+    border-color: var(--gold);
+  }
+}
